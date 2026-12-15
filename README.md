@@ -32,7 +32,7 @@ Kaggle: https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
 3. Open the notebook and run all cells in order
 
 ## Files
-- final project.ipynb: full code
+- Final project.ipynb: full code
 - hotel_cancellation_model.keras: trained model
 - requirements.txt: libraries
 
