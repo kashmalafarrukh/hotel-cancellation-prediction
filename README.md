@@ -38,4 +38,5 @@ Kaggle: https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
 
 ## Team
 [Kashmala farrukh  SP24-BBD-072
-Iqra Mubeen   FA23-BBD-060]
+Iqra Mubeen   FA23-BBD-060
+Mahnoor Riasat  SP24-BBD-078]
